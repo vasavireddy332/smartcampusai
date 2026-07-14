@@ -1,0 +1,300 @@
+{
+  "campus_stats": {
+    "total_students": 1240,
+    "total_faculty": 86,
+    "average_attendance": 84.6,
+    "active_courses": 32
+  },
+  "departments": [
+    {
+      "name": "Computer Science & Engineering",
+      "code": "CSE",
+      "students": 450,
+      "faculty": 28,
+      "avg_attendance": 88.2
+    },
+    {
+      "name": "Electronics & Communication",
+      "code": "ECE",
+      "students": 320,
+      "faculty": 22,
+      "avg_attendance": 83.5
+    },
+    {
+      "name": "Mechanical Engineering",
+      "code": "ME",
+      "students": 260,
+      "faculty": 18,
+      "avg_attendance": 80.1
+    },
+    {
+      "name": "Information Technology",
+      "code": "IT",
+      "students": 210,
+      "faculty": 18,
+      "avg_attendance": 86.4
+    }
+  ],
+  "courses": [
+    {
+      "code": "CSE-301",
+      "name": "Artificial Intelligence & Machine Learning",
+      "department": "CSE",
+      "instructor": "Dr. Aris Thorne",
+      "credits": 4,
+      "enrolled_students": 120,
+      "average_grade": "A-",
+      "room": "Lab-4"
+    },
+    {
+      "code": "CSE-302",
+      "name": "Database Management Systems",
+      "department": "CSE",
+      "instructor": "Prof. Sarah Jenkins",
+      "credits": 3,
+      "enrolled_students": 95,
+      "average_grade": "B+",
+      "room": "Room-204"
+    },
+    {
+      "code": "ECE-205",
+      "name": "Digital Signal Processing",
+      "department": "ECE",
+      "instructor": "Dr. Alan Mercer",
+      "credits": 4,
+      "enrolled_students": 80,
+      "average_grade": "B",
+      "room": "Lab-2"
+    },
+    {
+      "code": "ME-401",
+      "name": "Thermodynamics & Heat Transfer",
+      "department": "ME",
+      "instructor": "Prof. Robert Vance",
+      "credits": 3,
+      "enrolled_students": 75,
+      "average_grade": "B-",
+      "room": "Room-102"
+    },
+    {
+      "code": "IT-304",
+      "name": "Cloud Computing Architectures",
+      "department": "IT",
+      "instructor": "Dr. Elena Rostova",
+      "credits": 3,
+      "enrolled_students": 90,
+      "average_grade": "A",
+      "room": "Room-301"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Aris Thorne",
+      "designation": "Professor & Head",
+      "department": "CSE",
+      "email": "a.thorne@smartcampus.edu",
+      "office": "Block A - 402"
+    },
+    {
+      "name": "Prof. Sarah Jenkins",
+      "designation": "Associate Professor",
+      "department": "CSE",
+      "email": "s.jenkins@smartcampus.edu",
+      "office": "Block A - 405"
+    },
+    {
+      "name": "Dr. Alan Mercer",
+      "designation": "Associate Professor",
+      "department": "ECE",
+      "email": "a.mercer@smartcampus.edu",
+      "office": "Block B - 204"
+    },
+    {
+      "name": "Prof. Robert Vance",
+      "designation": "Professor",
+      "department": "ME",
+      "email": "r.vance@smartcampus.edu",
+      "office": "Block C - 108"
+    },
+    {
+      "name": "Dr. Elena Rostova",
+      "designation": "Assistant Professor",
+      "department": "IT",
+      "email": "e.rostova@smartcampus.edu",
+      "office": "Block A - 311"
+    }
+  ],
+  "timetable": [
+    {
+      "day": "Monday",
+      "time": "09:00 AM - 10:30 AM",
+      "course": "Artificial Intelligence & Machine Learning",
+      "code": "CSE-301",
+      "instructor": "Dr. Aris Thorne",
+      "room": "Lab-4"
+    },
+    {
+      "day": "Monday",
+      "time": "11:00 AM - 12:30 PM",
+      "course": "Database Management Systems",
+      "code": "CSE-302",
+      "instructor": "Prof. Sarah Jenkins",
+      "room": "Room-204"
+    },
+    {
+      "day": "Tuesday",
+      "time": "09:00 AM - 10:30 AM",
+      "course": "Digital Signal Processing",
+      "code": "ECE-205",
+      "instructor": "Dr. Alan Mercer",
+      "room": "Lab-2"
+    },
+    {
+      "day": "Tuesday",
+      "time": "02:00 PM - 03:30 PM",
+      "course": "Cloud Computing Architectures",
+      "code": "IT-304",
+      "instructor": "Dr. Elena Rostova",
+      "room": "Room-301"
+    },
+    {
+      "day": "Wednesday",
+      "time": "11:00 AM - 12:30 PM",
+      "course": "Artificial Intelligence & Machine Learning",
+      "code": "CSE-301",
+      "instructor": "Dr. Aris Thorne",
+      "room": "Lab-4"
+    },
+    {
+      "day": "Wednesday",
+      "time": "02:00 PM - 03:30 PM",
+      "course": "Thermodynamics & Heat Transfer",
+      "code": "ME-401",
+      "instructor": "Prof. Robert Vance",
+      "room": "Room-102"
+    },
+    {
+      "day": "Thursday",
+      "time": "09:00 AM - 10:30 AM",
+      "course": "Database Management Systems",
+      "code": "CSE-302",
+      "instructor": "Prof. Sarah Jenkins",
+      "room": "Room-204"
+    },
+    {
+      "day": "Thursday",
+      "time": "11:00 AM - 12:30 PM",
+      "course": "Digital Signal Processing",
+      "code": "ECE-205",
+      "instructor": "Dr. Alan Mercer",
+      "room": "Lab-2"
+    },
+    {
+      "day": "Friday",
+      "time": "09:00 AM - 10:30 AM",
+      "course": "Cloud Computing Architectures",
+      "code": "IT-304",
+      "instructor": "Dr. Elena Rostova",
+      "room": "Room-301"
+    },
+    {
+      "day": "Friday",
+      "time": "02:00 PM - 03:30 PM",
+      "course": "Thermodynamics & Heat Transfer",
+      "code": "ME-401",
+      "instructor": "Prof. Robert Vance",
+      "room": "Room-102"
+    }
+  ],
+  "notices": [
+    {
+      "id": 1,
+      "title": "Registration for Fall Semester 2026",
+      "category": "Academic",
+      "date": "2026-07-10",
+      "content": "Course registration for the upcoming Fall Semester starts on July 20th. Make sure to consult your advisors and clear any outstanding dues.",
+      "posted_by": "Office of Registrar",
+      "priority": "High"
+    },
+    {
+      "id": 2,
+      "title": "Smart Campus Hackathon 2026",
+      "category": "Events",
+      "date": "2026-07-12",
+      "content": "Join the 48-hour annual hackathon starting on August 5th. Build innovative solutions for smart classrooms, sustainable campus transportation, and AI teaching tools.",
+      "posted_by": "CSE Department",
+      "priority": "Medium"
+    },
+    {
+      "id": 3,
+      "title": "Midterm Examination Schedule",
+      "category": "Exam",
+      "date": "2026-07-14",
+      "content": "The midterm examination schedule for all undergraduate programs has been finalized. Exams will commence from August 18th to August 25th. Check the timetable portal for room assignments.",
+      "posted_by": "Controller of Examinations",
+      "priority": "High"
+    },
+    {
+      "id": 4,
+      "title": "Campus Gym Renovation",
+      "category": "General",
+      "date": "2026-07-14",
+      "content": "The main campus gymnasium will be closed for maintenance and equipment upgrades from July 15th to July 25th. We apologize for the inconvenience.",
+      "posted_by": "Facilities Management",
+      "priority": "Low"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "AI in Education Seminar",
+      "date": "2026-07-18",
+      "time": "10:00 AM - 12:30 PM",
+      "venue": "Main Auditorium",
+      "description": "A guest lecture by Dr. Alan Mercer on the integration of generative AI systems in modern university education frameworks."
+    },
+    {
+      "id": 2,
+      "title": "Coding Club Orientation",
+      "date": "2026-07-22",
+      "time": "04:00 PM - 05:30 PM",
+      "venue": "CSE Seminar Hall",
+      "description": "Orientation session for new undergraduate students looking to join the college programming community and ICPC groups."
+    },
+    {
+      "id": 3,
+      "title": "Annual Placement Drive",
+      "date": "2026-08-01",
+      "time": "09:00 AM - 05:00 PM",
+      "venue": "Placement Cell, Block B",
+      "description": "Recruitment interviews and networking opportunities for graduating seniors with top tech companies."
+    }
+  ],
+  "attendance_trends": {
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+    "CSE": [90.5, 88.3, 89.2, 87.5, 88.0, 88.2],
+    "ECE": [85.0, 83.2, 84.1, 82.0, 83.5, 83.5],
+    "ME": [82.3, 79.8, 80.5, 78.9, 79.5, 80.1],
+    "IT": [87.5, 85.4, 86.0, 85.2, 86.1, 86.4]
+  },
+  "attendance_logs": [
+    {
+      "date": "2026-07-14",
+      "course": "CSE-301",
+      "student_name": "Demo Student",
+      "status": "Present"
+    },
+    {
+      "date": "2026-07-13",
+      "course": "IT-304",
+      "student_name": "Demo Student",
+      "status": "Present"
+    },
+    {
+      "date": "2026-07-10",
+      "course": "CSE-301",
+      "student_name": "Demo Student",
+      "status": "Absent"
+    }
+  ]
+}

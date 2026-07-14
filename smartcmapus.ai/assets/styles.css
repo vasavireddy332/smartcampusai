@@ -1,0 +1,231 @@
+/* Modern Futuristic Glassmorphism Stylesheet - Smart Campus AI */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;550;700;850&family=Share+Tech+Mono&display=swap');
+
+/* Apply custom background and global font settings to the main container */
+.stApp {
+    background: #0d0e15 !important;
+    background-image: 
+        radial-gradient(circle at 20% 25%, rgba(131, 56, 236, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(69, 243, 255, 0.08) 0%, transparent 45%) !important;
+    color: #f8f9fa !important;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* Overriding Streamlit default typography */
+h1, h2, h3, h4, h5, h6, p, span, div, label {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* Customized Metric Card (Glassmorphic) */
+.metric-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 8px 0px;
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.3);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #45f3ff, #8338ec);
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(69, 243, 255, 0.3);
+    box-shadow: 0 12px 30px 0 rgba(69, 243, 255, 0.1);
+}
+
+.metric-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #a0aec0;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 6px;
+}
+
+.metric-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: 'Share Tech Mono', monospace !important;
+    background: linear-gradient(45deg, #ffffff, #45f3ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.metric-trend {
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 4px;
+}
+
+.trend-up {
+    color: #00e676;
+}
+
+.trend-down {
+    color: #ff1744;
+}
+
+/* Glassmorphism General Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 12px 0px;
+    box-shadow: 0 10px 30px 0 rgba(0, 0, 0, 0.35);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(131, 56, 236, 0.35);
+    box-shadow: 0 12px 35px 0 rgba(131, 56, 236, 0.1);
+}
+
+.card-icon {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.card-body {
+    font-size: 14px;
+    color: #cbd5e0;
+    line-height: 1.5;
+}
+
+/* Welcome Dashboard Banner */
+.welcome-banner {
+    background: linear-gradient(135deg, rgba(131, 56, 236, 0.2) 0%, rgba(69, 243, 255, 0.15) 100%);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px 0 rgba(0, 0, 0, 0.4);
+    border-left: 6px solid #45f3ff;
+}
+
+.welcome-title {
+    font-size: 36px;
+    font-weight: 850;
+    margin: 0 0 10px 0;
+    background: linear-gradient(45deg, #ffffff, #45f3ff, #8338ec);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.welcome-text {
+    font-size: 16px;
+    color: #e2e8f0;
+    margin: 0;
+}
+
+/* Custom Gradient Button Styles */
+div.stButton > button {
+    background: linear-gradient(135deg, #8338ec 0%, #45f3ff 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+    transition: all 0.25s ease !important;
+    box-shadow: 0 4px 15px rgba(131, 56, 236, 0.3) !important;
+    width: 100%;
+}
+
+div.stButton > button:hover {
+    transform: scale(1.02) !important;
+    box-shadow: 0 6px 20px rgba(69, 243, 255, 0.5) !important;
+    color: #ffffff !important;
+}
+
+div.stButton > button:active {
+    transform: scale(0.98) !important;
+}
+
+/* Streamlit Sidebar Customization */
+section[data-testid="stSidebar"] {
+    background-color: #0b0c10 !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+section[data-testid="stSidebar"] div.stRadio > label {
+    color: #a0aec0 !important;
+    font-weight: 500 !important;
+}
+
+/* Notice Category Badges */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-academic {
+    background-color: rgba(69, 243, 255, 0.15);
+    color: #45f3ff;
+    border: 1px solid rgba(69, 243, 255, 0.3);
+}
+
+.badge-events {
+    background-color: rgba(131, 56, 236, 0.15);
+    color: #c084fc;
+    border: 1px solid rgba(131, 56, 236, 0.3);
+}
+
+.badge-exam {
+    background-color: rgba(255, 0, 127, 0.15);
+    color: #ff007f;
+    border: 1px solid rgba(255, 0, 127, 0.3);
+}
+
+.badge-general {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #cbd5e0;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Profile Photo Circular Styling */
+.profile-img-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #45f3ff;
+    box-shadow: 0 0 15px rgba(69, 243, 255, 0.4);
+    object-fit: cover;
+}
